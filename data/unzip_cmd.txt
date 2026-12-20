@@ -1,0 +1,1 @@
+!unzip -q "/content/gdrive/My Drive/Colab Notebooks/ai/WM811k.zip" -d "/content/gdrive/My Drive/Colab Notebooks/ai"
